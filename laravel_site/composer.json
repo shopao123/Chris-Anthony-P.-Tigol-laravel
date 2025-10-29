@@ -1,0 +1,7 @@
+{
+  "name": "chris/laravel-site-skeleton",
+  "description": "Lightweight Laravel skeleton for Chris Anthony",
+  "require": {
+    "php": "^8.1"
+  }
+}
